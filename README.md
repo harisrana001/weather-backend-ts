@@ -49,7 +49,7 @@ Navigate to backend:
 
 Run following commands in terminal
 
-git clone https://github.com/YOUR_USERNAME/weather-backend-ts.git
+git clone https://github.com/harisrana001/weather-backend-ts.git
 
 cd weather-backend-ts
 
@@ -94,7 +94,7 @@ http://localhost:3000/health
 Clone the mobile project:
 
 Run
-git clone https://github.com/YOUR_USERNAME/weather-app.git
+git clone https://github.com/harisrana001/weather-app.git
 
 cd weather-app
 
